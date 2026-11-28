@@ -12,6 +12,7 @@ export const SITE = {
   tagline: "교육행정 AI 업무혁신 / AI-SEN 운영",
   portalUrl: "https://aisen.kr",
   chatbotUrl: "https://chatbot.aisen.kr",
+  schoolUrl: "https://school.aisen.kr",
   youtubeUrl: "https://www.youtube.com/@nikuncle",
   blogUrl: "https://bamnamoo.com/",
   disclaimerSite:

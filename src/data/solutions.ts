@@ -52,3 +52,32 @@ export const OTHER_TOOLS: { name: string; summary: string }[] = [
   { name: "시설대관", summary: "조례 기준 대관료·냉난방비 산출" },
   { name: "에듀파인 따라하기", summary: "화면 실습 가이드" },
 ];
+
+export interface ExtraService {
+  id: string;
+  badge: string;
+  name: string;
+  summary: string;
+  url: string;
+  linkLabel: string;
+}
+
+// 함께 운영하는 확장 서비스 (AI-SEN 스쿨, PrismView)
+export const EXTRA_SERVICES: ExtraService[] = [
+  {
+    id: "school",
+    badge: "통합 대시보드",
+    name: "AI-SEN 스쿨",
+    summary: "서울 학교 정보와 안전 현황을 한 화면에서 보는 통합 대시보드",
+    url: SITE.schoolUrl,
+    linkLabel: "school.aisen.kr 열기",
+  },
+  {
+    id: "prismview",
+    badge: "PC 프로그램 · 오프라인",
+    name: "PrismView",
+    summary: "빠른 사진 뷰어 · 증명사진 규격 맞춤 · 일괄 변환 (무설치 포터블 지원)",
+    url: `${SITE.portalUrl}/tools/prismview`,
+    linkLabel: "무료 다운로드",
+  },
+];

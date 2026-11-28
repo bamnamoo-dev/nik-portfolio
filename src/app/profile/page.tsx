@@ -5,7 +5,7 @@ import PrintButton from "../components/PrintButton";
 import StatusBadge from "../components/StatusBadge";
 import { SITE } from "@/data/site";
 import { LECTURES } from "@/data/lectures";
-import { FEATURED_SOLUTIONS } from "@/data/solutions";
+import { EXTRA_SERVICES, FEATURED_SOLUTIONS } from "@/data/solutions";
 import { VISIBLE_CREDENTIALS } from "@/data/credentials";
 
 export const metadata: Metadata = {
@@ -66,6 +66,14 @@ export default function ProfilePage() {
               </p>
               <p className="text-[#6e6e73]">{SITE.portalUrl.replace(/^https:\/\//, "")}</p>
             </li>
+            {EXTRA_SERVICES.map((s) => (
+              <li key={s.id}>
+                <p>
+                  <span className="font-bold">{s.name}</span> — {s.summary}
+                </p>
+                <p className="text-[#6e6e73] break-all">{s.url.replace(/^https:\/\//, "")}</p>
+              </li>
+            ))}
           </ul>
           <p className="mt-2 text-[#6e6e73]">{SITE.disclaimerAi}</p>
         </section>

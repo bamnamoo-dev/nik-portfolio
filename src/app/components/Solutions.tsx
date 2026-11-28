@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FEATURED_SOLUTIONS, OTHER_TOOLS, type Solution } from "@/data/solutions";
+import { EXTRA_SERVICES, FEATURED_SOLUTIONS, OTHER_TOOLS, type Solution } from "@/data/solutions";
 import { SITE } from "@/data/site";
 import { Chevron, ChevronLink, SectionHeading } from "./ui";
 
@@ -68,6 +68,29 @@ export default function Solutions() {
               </li>
             ))}
           </ul>
+        </div>
+
+        {/* 함께 운영하는 서비스 */}
+        <div className="reveal mt-4 grid md:grid-cols-2 gap-4">
+          {EXTRA_SERVICES.map((s) => (
+            <a
+              key={s.id}
+              href={s.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col justify-between rounded-3xl bg-paper p-8 md:p-10 transition-colors hover:bg-[#efeff4]"
+            >
+              <div>
+                <p className="text-xs font-semibold text-body">{s.badge}</p>
+                <h3 className="text-2xl font-semibold tracking-tight mt-2">{s.name}</h3>
+                <p className="text-body mt-2.5 leading-relaxed">{s.summary}</p>
+              </div>
+              <span className="inline-flex items-center gap-1.5 mt-6 text-accent-strong text-[16px] group-hover:underline underline-offset-4">
+                {s.linkLabel} <Chevron />
+                <span className="sr-only">(새 창)</span>
+              </span>
+            </a>
+          ))}
         </div>
 
         <p className="text-xs text-body text-center mt-8">{SITE.disclaimerAi}</p>
