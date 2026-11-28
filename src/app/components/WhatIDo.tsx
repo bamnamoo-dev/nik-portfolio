@@ -79,13 +79,13 @@ function BuildIllustration() {
 function Visual({ stepKey }: { stepKey: string }) {
   if (stepKey === "use")
     return (
-      <BrowserFrame url="chatbot.aisen.store">
+      <BrowserFrame url="chatbot.aisen.kr">
         <div className="relative aspect-[935/600]"><Image src="/images/shot-chatbot.webp" alt="AI-SEN 행정챗봇 화면" fill sizes="(min-width: 1024px) 520px, 100vw" className="object-cover object-top" /></div>
       </BrowserFrame>
     );
   if (stepKey === "build") return <BuildIllustration />;
   return (
-    <BrowserFrame url="aisen.store">
+    <BrowserFrame url="aisen.kr">
       <div className="relative aspect-[935/600] bg-[#f4f6fb]"><Image src="/images/shot-portal.webp" alt="AI-SEN 포털의 도구 목록 화면" fill sizes="(min-width: 1024px) 520px, 100vw" className="object-cover object-top" /></div>
     </BrowserFrame>
   );

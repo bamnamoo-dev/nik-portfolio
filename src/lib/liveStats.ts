@@ -1,7 +1,7 @@
 // AI-SEN 공개 집계 API에서 실사용 수치를 서버에서 받아옵니다.
 // 값은 코드에 넣지 않으며, 받아오지 못하면 null을 돌려주고 화면에서는 해당 지표를 숨깁니다.
 // record=0: 조회만 하고 방문자 수를 올리지 않습니다.
-const ENDPOINT = "https://chatbot.aisen.store/api/visitors?record=0";
+const ENDPOINT = "https://chatbot.aisen.kr/api/visitors?record=0";
 
 export interface LiveStats {
   chatbotTotal: number | null; // 챗봇 누적 질의응답 수

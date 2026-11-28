@@ -10,8 +10,8 @@ export const SITE = {
   affiliation: "서울특별시교육청",
   role: "교육행정직",
   tagline: "교육행정 AI 업무혁신 / AI-SEN 운영",
-  portalUrl: "https://aisen.store",
-  chatbotUrl: "https://chatbot.aisen.store",
+  portalUrl: "https://aisen.kr",
+  chatbotUrl: "https://chatbot.aisen.kr",
   youtubeUrl: "https://www.youtube.com/@nikuncle",
   blogUrl: "https://bamnamoo.com/",
   disclaimerSite:
@@ -20,14 +20,14 @@ export const SITE = {
     "AI 답변과 계산 결과는 업무 참고용이며, 공식 지침과 법령 원문을 반드시 확인하세요.",
 } as const;
 
-// 고정 지표: aisen.store에 이미 게시된 값만 사용합니다.
+// 고정 지표: aisen.kr에 이미 게시된 값만 사용합니다.
 export const STATIC_STATS = [
   { value: "16", unit: "종", label: "직접 운영 중인 업무 도구" },
   { value: "102", unit: "권", label: "공식 지침서 기반 챗봇" },
 ] as const;
 
 export const TRUST_CHIPS = [
-  "2026 공공 AI 대전환 챌린지 우수상",
+  "2026 공공 AI 대전환 챌린지 우수상 (서무비서 전국 2위)",
   "다년간의 교육행정 실무",
   "폐쇄망 PC 단독 실행(exe) 지원",
   "파일은 내 PC 브라우저에서만 처리",

@@ -77,7 +77,7 @@ export default function PrintCardPage() {
                 </ul>
               </div>
               <p style={{ fontSize: "7pt", lineHeight: 1.5, fontWeight: 700 }}>
-                ssanta.net<br />aisen.store
+                ssanta.net<br />aisen.kr
               </p>
             </div>
             <div className="flex items-center">

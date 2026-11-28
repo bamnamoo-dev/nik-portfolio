@@ -9,7 +9,7 @@ export interface Solution {
   imageAlt: string;
 }
 
-// 대표 솔루션 3개. 문구는 aisen.store에 게시된 설명 기준입니다.
+// 대표 솔루션 3개. 문구는 aisen.kr에 게시된 설명 기준입니다.
 export const FEATURED_SOLUTIONS: Solution[] = [
   {
     id: "chatbot",
@@ -37,7 +37,7 @@ export const FEATURED_SOLUTIONS: Solution[] = [
   },
 ];
 
-// "그 밖의 업무 도구" 목록. aisen.store 홈 목록 기준 (대표 솔루션 3개 + 아래 12개 = 16종, 출장여비는 챗봇에 포함).
+// "그 밖의 업무 도구" 목록. aisen.kr 홈 목록 기준 (대표 솔루션 3개 + 아래 12개 = 16종, 출장여비는 챗봇에 포함).
 export const OTHER_TOOLS: { name: string; summary: string }[] = [
   { name: "행정서고", summary: "공식 지침서 102권 열람" },
   { name: "학교회계", summary: "세부사업·추경 집행 대시보드 (베타)" },
