@@ -3,25 +3,77 @@ import { EXTRA_SERVICES, FEATURED_SOLUTIONS, OTHER_TOOLS, type Solution } from "
 import { SITE } from "@/data/site";
 import { Chevron, ChevronLink, SectionHeading } from "./ui";
 
-// 애플 제품 타일처럼: 가운데 정렬 제목 + 설명 + 파란 링크, 아래에 큰 화면 캡처
+// 타일별 배경 톤: 흰 바탕 위에서 각 솔루션이 뚜렷하게 구분되도록 대비를 줍니다.
+const TILE_THEME: Record<
+  string,
+  { card: string; sub: string; link: string; frameRing: string }
+> = {
+  chatbot: {
+    card: "bg-[#111827] text-white border border-white/10",
+    sub: "text-slate-300",
+    link: "text-[#67c6ff]",
+    frameRing: "ring-white/15 shadow-[0_24px_60px_-20px_rgb(0_0_0/0.65)]",
+  },
+  contract: {
+    card: "bg-[#eef5ff] text-ink border border-[#d6e6ff]",
+    sub: "text-[#475569]",
+    link: "text-accent-strong",
+    frameRing: "ring-black/[0.08] shadow-[0_20px_50px_-20px_rgb(15_23_42/0.2)]",
+  },
+  "cost-audit": {
+    card: "bg-[#eff8f3] text-ink border border-[#d5ede0]",
+    sub: "text-[#475569]",
+    link: "text-accent-strong",
+    frameRing: "ring-black/[0.08] shadow-[0_20px_50px_-20px_rgb(15_23_42/0.2)]",
+  },
+};
+
+const EXTRA_THEME: Record<
+  string,
+  { card: string; badge: string; sub: string; link: string }
+> = {
+  school: {
+    card: "bg-[#101c3d] text-white border border-white/10 hover:bg-[#17254d]",
+    badge: "bg-white/15 text-sky-200",
+    sub: "text-slate-300",
+    link: "text-[#67c6ff]",
+  },
+  prismview: {
+    card: "bg-[#fdf6ec] text-ink border border-[#f0dec2] hover:bg-[#faeedc]",
+    badge: "bg-amber-900/10 text-amber-900",
+    sub: "text-[#57534e]",
+    link: "text-accent-strong",
+  },
+};
+
+const DEFAULT_TILE_THEME = {
+  card: "bg-paper text-ink border border-black/[0.06]",
+  sub: "text-body",
+  link: "text-accent-strong",
+  frameRing: "ring-black/[0.06] shadow-[0_20px_50px_-20px_rgb(0_0_0/0.25)]",
+};
+
+// 애플 제품 타일처럼: 가운데 정렬 제목 + 설명 + 링크, 아래에 큰 화면 캡처
 function Tile({ s, large = false }: { s: Solution; large?: boolean }) {
+  const theme = TILE_THEME[s.id] ?? DEFAULT_TILE_THEME;
+
   return (
     <a
       href={s.url}
       target="_blank"
       rel="noopener noreferrer"
-      className={`reveal group flex flex-col rounded-3xl bg-paper overflow-hidden text-center ${large ? "md:col-span-2" : ""}`}
+      className={`reveal group flex flex-col rounded-3xl overflow-hidden text-center ${theme.card} ${large ? "md:col-span-2" : ""}`}
     >
       <div className={`px-6 ${large ? "pt-12 md:pt-16" : "pt-10 md:pt-12"}`}>
         <h3 className={`font-semibold tracking-tight ${large ? "text-3xl md:text-5xl" : "text-2xl md:text-3xl"}`}>{s.name}</h3>
-        <p className={`text-body mt-3 mx-auto max-w-xl ${large ? "text-lg md:text-xl" : "text-base md:text-lg"}`}>{s.summary}</p>
-        <span className="inline-flex items-center gap-1.5 mt-4 text-accent-strong text-[17px] group-hover:underline underline-offset-4">
+        <p className={`mt-3 mx-auto max-w-xl ${theme.sub} ${large ? "text-lg md:text-xl" : "text-base md:text-lg"}`}>{s.summary}</p>
+        <span className={`inline-flex items-center gap-1.5 mt-4 text-[17px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
           열어 보기 <Chevron />
           <span className="sr-only">(새 창)</span>
         </span>
       </div>
       <div
-        className={`relative mt-10 mx-auto w-[88%] rounded-t-xl overflow-hidden ring-1 ring-black/[0.06] shadow-[0_20px_50px_-20px_rgb(0_0_0/0.25)] ${
+        className={`relative mt-10 mx-auto w-[88%] rounded-t-xl overflow-hidden ring-1 ${theme.frameRing} ${
           large ? "aspect-[935/460] max-w-4xl" : "aspect-[16/9]"
         }`}
       >
@@ -53,17 +105,20 @@ export default function Solutions() {
         </div>
 
         {/* 그 밖의 도구 */}
-        <div className="reveal mt-4 rounded-3xl bg-paper px-6 py-12 md:px-14 md:py-16">
+        <div className="reveal mt-4 rounded-3xl bg-paper border border-black/[0.06] px-6 py-12 md:px-14 md:py-16">
           <div className="text-center mb-10">
             <h3 className="text-2xl md:text-3xl font-semibold tracking-tight">그 밖의 업무 도구</h3>
             <ChevronLink href={SITE.portalUrl} external className="mt-3 text-[17px]">
               전체 16종 보기
             </ChevronLink>
           </div>
-          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-6 max-w-4xl mx-auto">
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 max-w-4xl mx-auto">
             {OTHER_TOOLS.map((t) => (
-              <li key={t.name} className="border-t border-line pt-4">
-                <span className="block font-semibold">{t.name}</span>
+              <li
+                key={t.name}
+                className="rounded-2xl bg-white border border-black/[0.06] px-5 py-4 shadow-[0_1px_2px_rgb(0_0_0/0.03)]"
+              >
+                <span className="block font-semibold text-ink">{t.name}</span>
                 <span className="block text-sm text-body mt-1">{t.summary}</span>
               </li>
             ))}
@@ -72,25 +127,36 @@ export default function Solutions() {
 
         {/* 함께 운영하는 서비스 */}
         <div className="reveal mt-4 grid md:grid-cols-2 gap-4">
-          {EXTRA_SERVICES.map((s) => (
-            <a
-              key={s.id}
-              href={s.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-3xl bg-paper p-8 md:p-10 transition-colors hover:bg-[#efeff4]"
-            >
-              <div>
-                <p className="text-xs font-semibold text-body">{s.badge}</p>
-                <h3 className="text-2xl font-semibold tracking-tight mt-2">{s.name}</h3>
-                <p className="text-body mt-2.5 leading-relaxed">{s.summary}</p>
-              </div>
-              <span className="inline-flex items-center gap-1.5 mt-6 text-accent-strong text-[16px] group-hover:underline underline-offset-4">
-                {s.linkLabel} <Chevron />
-                <span className="sr-only">(새 창)</span>
-              </span>
-            </a>
-          ))}
+          {EXTRA_SERVICES.map((s) => {
+            const theme = EXTRA_THEME[s.id] ?? {
+              card: "bg-paper text-ink border border-black/[0.06] hover:bg-[#efeff4]",
+              badge: "bg-black/5 text-body",
+              sub: "text-body",
+              link: "text-accent-strong",
+            };
+
+            return (
+              <a
+                key={s.id}
+                href={s.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group flex flex-col justify-between rounded-3xl p-8 md:p-10 transition-colors ${theme.card}`}
+              >
+                <div>
+                  <span className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${theme.badge}`}>
+                    {s.badge}
+                  </span>
+                  <h3 className="text-2xl font-semibold tracking-tight mt-3">{s.name}</h3>
+                  <p className={`mt-2.5 leading-relaxed ${theme.sub}`}>{s.summary}</p>
+                </div>
+                <span className={`inline-flex items-center gap-1.5 mt-6 text-[16px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
+                  {s.linkLabel} <Chevron />
+                  <span className="sr-only">(새 창)</span>
+                </span>
+              </a>
+            );
+          })}
         </div>
 
         <p className="text-xs text-body text-center mt-8">{SITE.disclaimerAi}</p>
