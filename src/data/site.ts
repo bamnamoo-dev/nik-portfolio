@@ -26,4 +26,9 @@ export const STATIC_STATS = [
   { value: "102", unit: "권", label: "공식 지침서 기반 챗봇" },
 ] as const;
 
-export const TRUST_CHIPS = ["다년간의 교육행정 실무", "폐쇄망 PC 단독 실행(exe) 지원", "파일은 내 PC 브라우저에서만 처리"] as const;
+export const TRUST_CHIPS = [
+  "2026 공공 AI 대전환 챌린지 우수상",
+  "다년간의 교육행정 실무",
+  "폐쇄망 PC 단독 실행(exe) 지원",
+  "파일은 내 PC 브라우저에서만 처리",
+] as const;

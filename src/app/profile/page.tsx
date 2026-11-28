@@ -71,7 +71,7 @@ export default function ProfilePage() {
         </section>
 
         <section className="mb-6">
-          <h2 className={h2}>이력·자격</h2>
+          <h2 className={h2}>수상·이력·자격</h2>
           <ul className="space-y-2.5">
             {VISIBLE_CREDENTIALS.map((c) => (
               <li key={c.title} className="flex items-start gap-2">
@@ -80,6 +80,7 @@ export default function ProfilePage() {
                   <span className="font-bold">{c.title}</span>
                   {c.issuer && <span className="text-[#6e6e73]"> · {c.issuer}</span>}
                   {c.date && <span className="text-[#6e6e73]"> · {c.date}</span>}
+                  {c.detail && <span className="block text-[9.5pt] text-[#6e6e73] mt-0.5">{c.detail}</span>}
                 </span>
               </li>
             ))}

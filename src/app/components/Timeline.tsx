@@ -7,7 +7,7 @@ export default function Timeline() {
   return (
     <section id="credentials" className="bg-paper py-24 md:py-36">
       <div className="max-w-5xl mx-auto px-6">
-        <SectionHeading eyebrow="학습과 인증" title="이력·자격" />
+        <SectionHeading eyebrow="수상 · 학습과 인증" title="수상·이력·자격" />
 
         <ol className="reveal rounded-3xl bg-white px-6 md:px-10">
           {VISIBLE_CREDENTIALS.map((c) => (
@@ -21,6 +21,9 @@ export default function Timeline() {
                 <p className="text-sm text-body mt-1">
                   {[c.issuer, c.date].filter(Boolean).join(" · ")}
                 </p>
+                {c.detail && (
+                  <p className="text-sm text-body/90 mt-1.5 leading-relaxed">{c.detail}</p>
+                )}
                 {c.verifyUrl && (
                   <ChevronLink href={c.verifyUrl} external className="text-sm mt-2">
                     공식 인증 확인

@@ -1,11 +1,12 @@
 // 이력·자격 데이터. 이 파일만 수정하면 메인 페이지와 /profile에 함께 반영됩니다.
 // 확인되지 않은 자격·수상·직함은 추가하지 마세요. 인증서 원본 이미지는 사용하지 않습니다.
-export type CredentialStatus = "취득" | "진행 중" | "예정";
+export type CredentialStatus = "수상" | "취득" | "진행 중" | "예정";
 
 export interface Credential {
   status: CredentialStatus;
   title: string;
   issuer?: string;
+  detail?: string; // 수상 부문·경쟁률 등 부가 설명
   date?: string; // 화면에 표시되는 날짜 문구
   verifyUrl?: string; // 공식 인증 확인 링크 (직접 제공한 경우에만)
   badgeImage?: string; // 공식 임베드 배지 이미지 주소 (이름이 없는 배지만 사용)
@@ -13,6 +14,13 @@ export interface Credential {
 }
 
 export const CREDENTIALS: Credential[] = [
+  {
+    status: "수상",
+    title: "2026년 공공 AI 대전환 챌린지 우수상",
+    issuer: "행정안전부 · 한국지능정보사회진흥원(NIA) 원장상",
+    detail: "AI 미션 경진(서무비서) · 1,035개 출품작 중 결선 23팀(45:1), 전국 교육청 유일 진출·수상 (출품작: AI-SEN 서무비서)",
+    date: "2026.11.25 수상",
+  },
   {
     status: "취득",
     title: "Gemini 공인 교육 전문가 (Gemini Certified Educator)",

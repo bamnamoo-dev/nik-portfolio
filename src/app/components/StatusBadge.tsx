@@ -2,6 +2,7 @@ import type { CredentialStatus } from "@/data/credentials";
 
 // 색 점 + 글자로 상태를 표시합니다.
 const DOT: Record<CredentialStatus, string> = {
+  수상: "bg-[#0071e3]",
   취득: "bg-[#30d158]",
   "진행 중": "bg-[#ff9f0a]",
   예정: "bg-[#aeaeb2]",
