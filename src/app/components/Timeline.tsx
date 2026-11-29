@@ -30,12 +30,36 @@ export default function Timeline() {
                   </ChevronLink>
                 )}
               </div>
-              {c.badgeImage && (
+              {c.badgeImage && c.imageKind === "landscape" && (
+                <div className="shrink-0 w-full max-w-[240px] sm:w-44 md:w-52 aspect-[3/2] rounded-xl overflow-hidden border border-black/[0.08] shadow-sm bg-white">
+                  <Image
+                    src={c.badgeImage}
+                    alt={c.imageAlt ?? c.title}
+                    width={840}
+                    height={560}
+                    sizes="(min-width: 768px) 208px, 240px"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
+              {c.badgeImage && c.imageKind === "portrait" && (
+                <div className="shrink-0 w-28 sm:w-28 md:w-32 aspect-[578/806] rounded-xl overflow-hidden border border-black/[0.08] shadow-sm bg-white">
+                  <Image
+                    src={c.badgeImage}
+                    alt={c.imageAlt ?? c.title}
+                    width={578}
+                    height={806}
+                    sizes="(min-width: 768px) 128px, 112px"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
+              {c.badgeImage && (!c.imageKind || c.imageKind === "badge") && (
                 // 원본은 바깥 여백이 넓어서, 확대 후 가장자리를 잘라 배지 그림만 크게 보이게 합니다.
                 <div className="shrink-0 w-24 h-24 sm:w-28 sm:h-28 md:w-40 md:h-40 sm:-my-4 md:-my-6 overflow-hidden">
                   <Image
                     src={c.badgeImage}
-                    alt="Gemini Certified Educator 배지"
+                    alt={c.imageAlt ?? c.title}
                     width={400}
                     height={400}
                     sizes="(min-width: 768px) 232px, 162px"

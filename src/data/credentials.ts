@@ -2,6 +2,8 @@
 // 확인되지 않은 자격·수상·직함은 추가하지 마세요. 인증서 원본 이미지는 사용하지 않습니다.
 export type CredentialStatus = "수상" | "취득" | "진행 중" | "예정";
 
+export type CredentialImageKind = "badge" | "landscape" | "portrait";
+
 export interface Credential {
   status: CredentialStatus;
   title: string;
@@ -9,7 +11,9 @@ export interface Credential {
   detail?: string; // 수상 부문·경쟁률 등 부가 설명
   date?: string; // 화면에 표시되는 날짜 문구
   verifyUrl?: string; // 공식 인증 확인 링크 (직접 제공한 경우에만)
-  badgeImage?: string; // 공식 임베드 배지 이미지 주소 (이름이 없는 배지만 사용)
+  badgeImage?: string; // 배지·상장·인증서 이미지 주소 (실명·인증번호 등 개인정보 제외)
+  imageAlt?: string;
+  imageKind?: CredentialImageKind;
   show?: boolean; // false면 화면에서 숨김
 }
 
@@ -20,6 +24,9 @@ export const CREDENTIALS: Credential[] = [
     issuer: "행정안전부 · 한국지능정보사회진흥원(NIA) 원장상",
     detail: "세션 2 AI 미션 경진(서무비서) 전국 2위 · 1,035개 출품작 중 결선 23팀(45:1), 전국 교육청 유일 진출·수상 (출품작: AI-SEN 서무비서)",
     date: "2026.11.25 수상",
+    badgeImage: "/images/award-ai-challenge-2026.webp",
+    imageAlt: "2026년 공공 AI 대전환 챌린지 우수상 (한국지능정보사회진흥원 원장상) 수상 보드",
+    imageKind: "landscape",
   },
   {
     status: "취득",
@@ -31,12 +38,18 @@ export const CREDENTIALS: Credential[] = [
     verifyUrl: "",
     // Google for Education 공식 배지 (Accredible에서 받은 400px 이미지)
     badgeImage: "/images/badge-gemini-educator.png",
+    imageAlt: "Gemini Certified Educator 배지",
+    imageKind: "badge",
   },
   {
     status: "취득",
     title: "행정안전부 AI 챔피언 블루 인증",
-    // 2026.10.28 시험 → 2026.11 인증 통보, 인증서 발급 예정일 2026-11-20
-    date: "2026.11 인증 취득",
+    issuer: "행정안전부 · 한국지능정보사회진흥원(NIA)",
+    // 2026.10.28 시험 → 2026.11 인증 통보, 인증서 발급
+    date: "2026.10.28 인증 취득",
+    badgeImage: "/images/cert-ai-champion-blue.webp",
+    imageAlt: "행정안전부 AI 챔피언 블루 인증서 (개인정보 제외)",
+    imageKind: "portrait",
   },
   {
     status: "진행 중",
