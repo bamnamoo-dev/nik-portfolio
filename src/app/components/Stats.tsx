@@ -14,19 +14,19 @@ export default async function Stats() {
 
   return (
     <div className="reveal">
-      <dl className={`grid grid-cols-2 ${items.length > 2 ? "lg:grid-cols-4" : ""} gap-y-10 gap-x-6 border-t border-line pt-10`}>
+      <dl className={`grid grid-cols-2 ${items.length > 2 ? "lg:grid-cols-4" : ""} gap-y-8 sm:gap-y-10 gap-x-4 sm:gap-x-6 border-t border-line pt-9 sm:pt-10`}>
         {items.map((s, i) => (
           // 숫자를 위에 보이도록 화면에서만 순서를 뒤집습니다 (dl 규칙상 dt가 먼저).
-          <div key={s.label} className="flex flex-col-reverse text-center">
-            <dt className="text-sm text-body mt-2 flex items-center justify-center gap-1.5">
+          <div key={s.label} className="flex flex-col-reverse items-center text-center">
+            <dt className="text-xs sm:text-sm text-body mt-2 flex items-center justify-center gap-1.5 leading-snug">
               {i >= STATIC_STATS.length && (
-                <span className="w-1.5 h-1.5 rounded-full bg-[#30d158] anim-pulse" aria-hidden="true"></span>
+                <span className="w-1.5 h-1.5 shrink-0 rounded-full bg-[#30d158] anim-pulse" aria-hidden="true"></span>
               )}
-              {s.label}
+              <span>{s.label}</span>
             </dt>
-            <dd className="text-4xl md:text-5xl font-semibold tracking-tight tabular-nums">
+            <dd className="text-[1.75rem] sm:text-4xl md:text-5xl font-semibold tracking-tight tabular-nums whitespace-nowrap">
               {s.value}
-              <span className="text-xl md:text-2xl font-medium text-body ml-0.5">{s.unit}</span>
+              <span className="text-base sm:text-xl md:text-2xl font-medium text-body ml-0.5">{s.unit}</span>
             </dd>
           </div>
         ))}

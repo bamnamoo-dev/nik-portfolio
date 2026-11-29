@@ -64,16 +64,16 @@ function Tile({ s, large = false }: { s: Solution; large?: boolean }) {
       rel="noopener noreferrer"
       className={`reveal group flex flex-col rounded-3xl overflow-hidden text-center ${theme.card} ${large ? "md:col-span-2" : ""}`}
     >
-      <div className={`px-6 ${large ? "pt-12 md:pt-16" : "pt-10 md:pt-12"}`}>
-        <h3 className={`font-semibold tracking-tight ${large ? "text-3xl md:text-5xl" : "text-2xl md:text-3xl"}`}>{s.name}</h3>
-        <p className={`mt-3 mx-auto max-w-xl ${theme.sub} ${large ? "text-lg md:text-xl" : "text-base md:text-lg"}`}>{s.summary}</p>
-        <span className={`inline-flex items-center gap-1.5 mt-4 text-[17px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
+      <div className={`px-5 sm:px-6 ${large ? "pt-10 sm:pt-12 md:pt-16" : "pt-8 sm:pt-10 md:pt-12"}`}>
+        <h3 className={`font-semibold tracking-tight leading-snug ${large ? "text-[1.6rem] sm:text-3xl md:text-5xl" : "text-[1.4rem] sm:text-2xl md:text-3xl"}`}>{s.name}</h3>
+        <p className={`mt-2.5 sm:mt-3 mx-auto max-w-xl leading-relaxed ${theme.sub} ${large ? "text-[15px] sm:text-lg md:text-xl" : "text-[14.5px] sm:text-base md:text-lg"}`}>{s.summary}</p>
+        <span className={`inline-flex items-center gap-1.5 mt-4 text-[15px] sm:text-[17px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
           열어 보기 <Chevron />
           <span className="sr-only">(새 창)</span>
         </span>
       </div>
       <div
-        className={`relative mt-10 mx-auto w-[88%] rounded-t-xl overflow-hidden ring-1 ${theme.frameRing} ${
+        className={`relative mt-7 sm:mt-10 mx-auto w-[92%] sm:w-[88%] rounded-t-xl overflow-hidden ring-1 ${theme.frameRing} ${
           large ? "aspect-[935/460] max-w-4xl" : "aspect-[16/9]"
         }`}
       >
@@ -105,21 +105,21 @@ export default function Solutions() {
         </div>
 
         {/* 그 밖의 도구 */}
-        <div className="reveal mt-4 rounded-3xl bg-paper border border-black/[0.06] px-6 py-12 md:px-14 md:py-16">
-          <div className="text-center mb-10">
-            <h3 className="text-2xl md:text-3xl font-semibold tracking-tight">그 밖의 업무 도구</h3>
-            <ChevronLink href={SITE.portalUrl} external className="mt-3 text-[17px]">
+        <div className="reveal mt-4 rounded-3xl bg-paper border border-black/[0.06] px-4 py-10 sm:px-6 sm:py-12 md:px-14 md:py-16">
+          <div className="text-center mb-8 sm:mb-10">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight">그 밖의 업무 도구</h3>
+            <ChevronLink href={SITE.portalUrl} external className="mt-2.5 sm:mt-3 text-[15px] sm:text-[17px]">
               전체 16종 보기
             </ChevronLink>
           </div>
-          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 max-w-4xl mx-auto">
+          <ul className="grid grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3.5 max-w-4xl mx-auto">
             {OTHER_TOOLS.map((t) => (
               <li
                 key={t.name}
-                className="rounded-2xl bg-white border border-black/[0.06] px-5 py-4 shadow-[0_1px_2px_rgb(0_0_0/0.03)]"
+                className="rounded-2xl bg-white border border-black/[0.06] px-3.5 py-3.5 sm:px-5 sm:py-4 shadow-[0_1px_2px_rgb(0_0_0/0.03)]"
               >
-                <span className="block font-semibold text-ink">{t.name}</span>
-                <span className="block text-sm text-body mt-1">{t.summary}</span>
+                <span className="block text-[14.5px] sm:text-base font-semibold text-ink">{t.name}</span>
+                <span className="block text-xs sm:text-sm text-body mt-1 leading-snug">{t.summary}</span>
               </li>
             ))}
           </ul>
@@ -141,16 +141,16 @@ export default function Solutions() {
                 href={s.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`group flex flex-col justify-between rounded-3xl p-8 md:p-10 transition-colors ${theme.card}`}
+                className={`group flex flex-col justify-between rounded-3xl p-6 sm:p-8 md:p-10 transition-colors ${theme.card}`}
               >
                 <div>
                   <span className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${theme.badge}`}>
                     {s.badge}
                   </span>
-                  <h3 className="text-2xl font-semibold tracking-tight mt-3">{s.name}</h3>
-                  <p className={`mt-2.5 leading-relaxed ${theme.sub}`}>{s.summary}</p>
+                  <h3 className="text-xl sm:text-2xl font-semibold tracking-tight mt-3">{s.name}</h3>
+                  <p className={`text-[14.5px] sm:text-base mt-2 leading-relaxed ${theme.sub}`}>{s.summary}</p>
                 </div>
-                <span className={`inline-flex items-center gap-1.5 mt-6 text-[16px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
+                <span className={`inline-flex items-center gap-1.5 mt-5 sm:mt-6 text-[15px] sm:text-[16px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
                   {s.linkLabel} <Chevron />
                   <span className="sr-only">(새 창)</span>
                 </span>

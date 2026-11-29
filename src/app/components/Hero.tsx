@@ -18,28 +18,35 @@ export default function Hero() {
           />
         </div>
 
-        <p className="text-base md:text-xl font-semibold text-body mb-3">교육행정직 · AI-SEN 운영</p>
+        <p className="text-sm sm:text-base md:text-xl font-semibold text-body mb-3">교육행정직 · AI-SEN 운영</p>
 
-        <h1 className="text-[2.6rem] leading-[1.1] sm:text-6xl md:text-7xl lg:text-[5.5rem] font-semibold tracking-tight">
-          교육행정, AI로 다시 만들다.
+        <h1 className="text-[2.15rem] leading-[1.15] sm:text-6xl md:text-7xl lg:text-[5.5rem] font-semibold tracking-tight">
+          교육행정,
+          <br className="sm:hidden" /> AI로 다시 만들다.
         </h1>
 
-        <p className="text-lg md:text-2xl text-body leading-snug mt-5 md:mt-6 max-w-2xl mx-auto">
+        <p className="text-base sm:text-lg md:text-2xl text-body leading-relaxed sm:leading-snug mt-4 sm:mt-5 md:mt-6 max-w-2xl mx-auto">
           현직 실무자가 직접 만들고 나누는 업무 도구.
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-7 mt-9">
-          <a href={SITE.portalUrl} target="_blank" rel="noopener noreferrer" className={btnPrimary}>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-7 mt-8 sm:mt-9">
+          <a href={SITE.portalUrl} target="_blank" rel="noopener noreferrer" className={`${btnPrimary} w-full sm:w-auto max-w-[260px]`}>
             AI-SEN 둘러보기
             <span className="sr-only">(새 창)</span>
           </a>
-          <ChevronLink href="#contact" className="text-[17px]">연락하기</ChevronLink>
+          <ChevronLink href="#contact" className="text-[16px] sm:text-[17px] py-1">연락하기</ChevronLink>
         </div>
 
-        <ul className="flex flex-wrap justify-center gap-x-2 gap-y-1 mt-10 text-sm text-body">
+        <ul className="flex flex-wrap justify-center gap-2 mt-8 sm:mt-10 max-w-2xl mx-auto">
           {TRUST_CHIPS.map((c, i) => (
-            <li key={c} className="flex items-center gap-2">
-              {i > 0 && <span aria-hidden="true" className="text-line">·</span>}
+            <li
+              key={c}
+              className={`rounded-full px-3.5 py-1.5 text-xs sm:text-[13px] leading-none border ${
+                i === 0
+                  ? "bg-[#eef5ff] text-[#0055b3] border-[#d6e6ff] font-medium"
+                  : "bg-paper text-body border-black/[0.05]"
+              }`}
+            >
               {c}
             </li>
           ))}

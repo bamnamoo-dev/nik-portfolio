@@ -51,14 +51,14 @@ export default function Home() {
       </main>
 
       <footer className="bg-paper text-xs text-body">
-        <div className="max-w-5xl mx-auto px-6 py-10">
+        <div className="max-w-5xl mx-auto px-6 py-10 text-center md:text-left">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-5 border-b border-line">
-            <p>
+            <p className="leading-relaxed">
               <span className="text-ink font-semibold">Nik</span>
               <span className="mx-2 text-line" aria-hidden="true">|</span>
               교육행정 AI 업무혁신, 현직 실무자가 직접 만들고 운영합니다.
             </p>
-            <nav aria-label="바로가기" className="flex flex-wrap gap-x-5 gap-y-2">
+            <nav aria-label="바로가기" className="flex flex-wrap justify-center md:justify-end gap-x-5 gap-y-2">
               <a href={SITE.youtubeUrl} target="_blank" rel="noopener noreferrer" className="hover:text-ink hover:underline">YouTube</a>
               <a href={SITE.blogUrl} target="_blank" rel="noopener noreferrer" className="hover:text-ink hover:underline">Blog</a>
               <a href={SITE.portalUrl} target="_blank" rel="noopener noreferrer" className="hover:text-ink hover:underline">AI-SEN</a>
@@ -66,7 +66,7 @@ export default function Home() {
               <Link href="/profile" className="hover:text-ink hover:underline">프로필</Link>
             </nav>
           </div>
-          <div className="pt-5 flex flex-col md:flex-row md:justify-between gap-2">
+          <div className="pt-5 flex flex-col md:flex-row md:justify-between gap-2 leading-relaxed">
             <p>{SITE.disclaimerSite}</p>
             <p>© 2026 Nik</p>
           </div>
