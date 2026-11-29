@@ -41,7 +41,7 @@ export default function Hero() {
           {TRUST_CHIPS.map((c, i) => (
             <li
               key={c}
-              className={`rounded-full px-3.5 py-1.5 text-xs sm:text-[13px] leading-none border ${
+              className={`rounded-full px-3.5 py-1.5 text-xs sm:text-[13px] leading-snug text-center border ${
                 i === 0
                   ? "bg-[#eef5ff] text-[#0055b3] border-[#d6e6ff] font-medium"
                   : "bg-paper text-body border-black/[0.05]"

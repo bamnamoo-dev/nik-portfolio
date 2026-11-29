@@ -64,7 +64,7 @@ function Tile({ s, large = false }: { s: Solution; large?: boolean }) {
       rel="noopener noreferrer"
       className={`reveal group flex flex-col rounded-3xl overflow-hidden text-center ${theme.card} ${large ? "md:col-span-2" : ""}`}
     >
-      <div className={`px-5 sm:px-6 ${large ? "pt-10 sm:pt-12 md:pt-16" : "pt-8 sm:pt-10 md:pt-12"}`}>
+      <div className={`flex-1 flex flex-col items-center px-5 sm:px-6 ${large ? "pt-10 sm:pt-12 md:pt-16" : "pt-8 sm:pt-10 md:pt-12"}`}>
         <h3 className={`font-semibold tracking-tight leading-snug ${large ? "text-[1.6rem] sm:text-3xl md:text-5xl" : "text-[1.4rem] sm:text-2xl md:text-3xl"}`}>{s.name}</h3>
         <p className={`mt-2.5 sm:mt-3 mx-auto max-w-xl leading-relaxed ${theme.sub} ${large ? "text-[15px] sm:text-lg md:text-xl" : "text-[14.5px] sm:text-base md:text-lg"}`}>{s.summary}</p>
         <span className={`inline-flex items-center gap-1.5 mt-4 text-[15px] sm:text-[17px] font-medium group-hover:underline underline-offset-4 ${theme.link}`}>
@@ -116,9 +116,10 @@ export default function Solutions() {
             {OTHER_TOOLS.map((t) => (
               <li
                 key={t.name}
-                className="rounded-2xl bg-white border border-black/[0.06] px-3.5 py-3.5 sm:px-5 sm:py-4 shadow-[0_1px_2px_rgb(0_0_0/0.03)]"
+                className="flex flex-col rounded-2xl bg-white border border-black/[0.06] px-3.5 py-3.5 sm:px-5 sm:py-4 shadow-[0_1px_2px_rgb(0_0_0/0.03)]"
               >
-                <span className="block text-[14.5px] sm:text-base font-semibold text-ink">{t.name}</span>
+                <span className="text-[11px] font-medium text-body/80">{t.category}</span>
+                <span className="block text-[14.5px] sm:text-base font-semibold text-ink mt-0.5">{t.name}</span>
                 <span className="block text-xs sm:text-sm text-body mt-1 leading-snug">{t.summary}</span>
               </li>
             ))}

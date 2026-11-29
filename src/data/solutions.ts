@@ -37,20 +37,20 @@ export const FEATURED_SOLUTIONS: Solution[] = [
   },
 ];
 
-// "그 밖의 업무 도구" 목록. aisen.kr 홈 목록 기준 (대표 솔루션 3개 + 아래 12개 = 16종, 출장여비는 챗봇에 포함).
-export const OTHER_TOOLS: { name: string; summary: string }[] = [
-  { name: "행정서고", summary: "공식 지침서 102권 열람" },
-  { name: "학교회계", summary: "세부사업·추경 집행 대시보드 (베타)" },
-  { name: "예산정산", summary: "세입세출 정산과 잔액 분석" },
-  { name: "엑셀수합", summary: "학교 엑셀을 한 장으로 수합" },
-  { name: "엑셀분리", summary: "시트를 개별 파일로 분리" },
-  { name: "급여식대", summary: "임금대장 식대 공제 추출" },
-  { name: "학생진급", summary: "나이스 → K-에듀파인 진급 매칭" },
-  { name: "기안문", summary: "기안문 237종, 서식 71종" },
-  { name: "지출바인더", summary: "증빙서 측면 라벨 인쇄" },
-  { name: "교실배치도", summary: "층별 평면도·교실 배치도" },
-  { name: "시설대관", summary: "조례 기준 대관료·냉난방비 산출" },
-  { name: "에듀파인 따라하기", summary: "화면 실습 가이드" },
+// "그 밖의 업무 도구" 목록. aisen.kr 홈 카테고리순 정렬 (AI·지침 → 회계·예산 → 행정·엑셀 → 서식·공간).
+export const OTHER_TOOLS: { name: string; summary: string; category: string }[] = [
+  { category: "AI·지침", name: "행정서고", summary: "공식 지침서 102권 열람" },
+  { category: "AI·지침", name: "에듀파인 따라하기", summary: "화면 클릭 실습 가이드" },
+  { category: "회계·예산", name: "학교회계", summary: "세부사업·추경 집행 대시보드" },
+  { category: "회계·예산", name: "예산정산", summary: "세입세출 정산과 잔액 분석" },
+  { category: "행정·엑셀", name: "엑셀수합", summary: "학교 엑셀을 한 장으로 수합" },
+  { category: "행정·엑셀", name: "엑셀분리", summary: "시트를 개별 파일로 분리" },
+  { category: "행정·엑셀", name: "급여식대", summary: "임금대장 식대 공제 추출" },
+  { category: "행정·엑셀", name: "학생진급", summary: "나이스→에듀파인 진급 매칭" },
+  { category: "서식·공간", name: "기안문", summary: "기안문 237종 · 서식 71종" },
+  { category: "서식·공간", name: "지출바인더", summary: "증빙서 측면 라벨 인쇄" },
+  { category: "서식·공간", name: "교실배치도", summary: "층별 평면도·교실 배치도" },
+  { category: "서식·공간", name: "시설대관", summary: "조례 기준 대관료·냉난방비" },
 ];
 
 export interface ExtraService {

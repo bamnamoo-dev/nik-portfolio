@@ -21,6 +21,7 @@ export const LECTURES: Lecture[] = [
     highlights: [
       "AI 기본 개념 및 생성형 AI 핵심 이해",
       "업무에 바로 적용하는 LLM 기초 사용법",
+      "실무 문서·규정 질문 프롬프트 작성 실습",
     ],
     audience: "AI를 처음 접하는 실무자",
     tools: [{ name: "AI-SEN 행정챗봇", url: SITE.chatbotUrl }],

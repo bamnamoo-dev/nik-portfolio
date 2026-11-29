@@ -30,6 +30,16 @@ export const CREDENTIALS: Credential[] = [
   },
   {
     status: "취득",
+    title: "행정안전부 AI 챔피언 블루 인증",
+    issuer: "행정안전부 · 한국지능정보사회진흥원(NIA)",
+    // 2026.10.28 시험 → 2026.11 인증 통보, 인증서 발급
+    date: "2026.10.28 인증 취득",
+    badgeImage: "/images/cert-ai-champion-blue.webp",
+    imageAlt: "행정안전부 AI 챔피언 블루 인증서 (개인정보 제외)",
+    imageKind: "portrait",
+  },
+  {
+    status: "취득",
     title: "Gemini 공인 교육 전문가 (Gemini Certified Educator)",
     issuer: "Google for Education",
     // 인증서 기준: 발급 2026-04-10, 만료 2029-04-10
@@ -40,16 +50,6 @@ export const CREDENTIALS: Credential[] = [
     badgeImage: "/images/badge-gemini-educator.png",
     imageAlt: "Gemini Certified Educator 배지",
     imageKind: "badge",
-  },
-  {
-    status: "취득",
-    title: "행정안전부 AI 챔피언 블루 인증",
-    issuer: "행정안전부 · 한국지능정보사회진흥원(NIA)",
-    // 2026.10.28 시험 → 2026.11 인증 통보, 인증서 발급
-    date: "2026.10.28 인증 취득",
-    badgeImage: "/images/cert-ai-champion-blue.webp",
-    imageAlt: "행정안전부 AI 챔피언 블루 인증서 (개인정보 제외)",
-    imageKind: "portrait",
   },
   {
     status: "진행 중",

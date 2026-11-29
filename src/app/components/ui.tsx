@@ -64,7 +64,7 @@ export function SectionHeading({
   center?: boolean;
 }) {
   return (
-    <div className={`reveal mb-10 sm:mb-12 md:mb-16 ${center ? "text-center mx-auto max-w-3xl" : "max-w-3xl"}`}>
+    <div className={`reveal mb-10 sm:mb-12 md:mb-16 ${center ? "text-center mx-auto max-w-3xl" : "text-center md:text-left mx-auto md:mx-0 max-w-3xl"}`}>
       {eyebrow && <p className="text-sm sm:text-base md:text-lg font-semibold text-body mb-2">{eyebrow}</p>}
       <h2 className="text-[1.875rem] leading-[1.18] sm:text-4xl md:text-6xl font-semibold tracking-tight">{title}</h2>
       {sub && <p className="text-[15px] sm:text-lg md:text-xl text-body leading-relaxed mt-3 sm:mt-4">{sub}</p>}

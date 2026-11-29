@@ -28,7 +28,7 @@ export const STATIC_STATS = [
 ] as const;
 
 export const TRUST_CHIPS = [
-  "2026 공공 AI 대전환 챌린지 우수상 (서무비서 전국 2위)",
+  "2026 공공 AI 대전환 챌린지 우수상 · 전국 2위",
   "다년간의 교육행정 실무",
   "폐쇄망 PC 단독 실행(exe) 지원",
   "파일은 내 PC 브라우저에서만 처리",

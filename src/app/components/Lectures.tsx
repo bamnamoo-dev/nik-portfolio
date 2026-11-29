@@ -30,23 +30,25 @@ export default function Lectures() {
                   </li>
                 ))}
               </ul>
-              <p className="text-xs sm:text-sm text-body mt-5 mb-6 pt-4 border-t border-line/70">
-                참고 사례{" "}
-                {lec.tools.map((t, i) => (
-                  <span key={t.name}>
-                    {i > 0 && ", "}
-                    <a href={t.url} target="_blank" rel="noopener noreferrer" className="text-accent-strong hover:underline underline-offset-2">
-                      {t.name}
-                    </a>
-                  </span>
-                ))}
-              </p>
-              <ChevronLink
-                href={`/?type=lecture&topic=${encodeURIComponent(`${lec.level} (${lec.duration}) - ${lec.title}`)}#contact`}
-                className="mt-auto text-[15px]"
-              >
-                문의하기
-              </ChevronLink>
+              <div className="mt-auto pt-5">
+                <p className="text-xs sm:text-sm text-body pt-4 pb-5 border-t border-line/70">
+                  참고 사례{" "}
+                  {lec.tools.map((t, i) => (
+                    <span key={t.name}>
+                      {i > 0 && ", "}
+                      <a href={t.url} target="_blank" rel="noopener noreferrer" className="text-accent-strong hover:underline underline-offset-2">
+                        {t.name}
+                      </a>
+                    </span>
+                  ))}
+                </p>
+                <ChevronLink
+                  href={`/?type=lecture&topic=${encodeURIComponent(`${lec.level} (${lec.duration}) - ${lec.title}`)}#contact`}
+                  className="text-[15px]"
+                >
+                  문의하기
+                </ChevronLink>
+              </div>
             </li>
           ))}
         </ul>

@@ -57,14 +57,14 @@ export default function Creative() {
               href={c.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="reveal group block rounded-3xl overflow-hidden bg-white"
+              className="reveal group flex flex-col rounded-3xl overflow-hidden bg-white border border-black/[0.06]"
             >
               {c.art}
-              <div className="p-7 md:p-8">
+              <div className="flex-1 flex flex-col p-6 sm:p-7 md:p-8">
                 <p className="text-sm font-semibold text-body">{c.tag}</p>
-                <h3 className="text-2xl font-semibold tracking-tight mt-1">{c.title}</h3>
-                <p className="text-body mt-2">{c.desc}</p>
-                <span className="inline-flex items-center gap-1.5 mt-4 text-accent-strong group-hover:underline underline-offset-4">
+                <h3 className="text-xl sm:text-2xl font-semibold tracking-tight mt-1">{c.title}</h3>
+                <p className="text-[14.5px] sm:text-base text-body mt-2 leading-relaxed">{c.desc}</p>
+                <span className="inline-flex items-center gap-1.5 mt-auto pt-4 text-accent-strong group-hover:underline underline-offset-4">
                   {c.cta} <Chevron />
                   <span className="sr-only">(새 창)</span>
                 </span>
