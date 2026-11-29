@@ -21,19 +21,19 @@ export const FEATURED_SOLUTIONS: Solution[] = [
   },
   {
     id: "contract",
-    name: "서울교육 계약나침반",
+    name: "AI-SEN 계약",
     summary: "2026 지침 기준 계약방법 판단과 구비서류 안내",
     url: `${SITE.portalUrl}/tools/contract`,
     image: "/images/shot-contract.webp",
-    imageAlt: "서울교육 계약나침반 화면",
+    imageAlt: "AI-SEN 계약 화면",
   },
   {
     id: "cost-audit",
-    name: "공사원가 스마트 검수",
+    name: "AI-SEN 공사원가",
     summary: "조달청 고시 제비율 기준 역산 검증 및 검수 보고서 출력",
     url: `${SITE.portalUrl}/tools/cost-audit`,
     image: "/images/shot-cost-audit.webp",
-    imageAlt: "공사원가 스마트 검수 화면",
+    imageAlt: "AI-SEN 공사원가 화면",
   },
 ];
 
