@@ -20,7 +20,7 @@ export interface Credential {
 export const CREDENTIALS: Credential[] = [
   {
     status: "수상",
-    title: "2026년 공공 AI 대전환 챌린지 우수상 (서무비서 부문 전국 2위)",
+    title: "행정안전부 공공 AI 대전환 챌린지 우수상 (서무비서 부문 전국 2위)",
     issuer: "행정안전부 · 한국지능정보사회진흥원(NIA) 원장상",
     detail: "세션 2 AI 미션 경진(서무비서) 전국 2위 · 1,035개 출품작 중 결선 23팀(45:1), 전국 교육청 유일 진출·수상 (출품작: AI-SEN 서무비서)",
     date: "2026.11.25 수상",
@@ -53,7 +53,7 @@ export const CREDENTIALS: Credential[] = [
   },
   {
     status: "진행 중",
-    title: "서울특별시교육청 및 통합노조 AI 혁신가 과정 (10주)",
+    title: "서울특별시교육청 및 통합노조 AI 혁신가 과정 1기 (10주)",
     date: "~2026.12.11",
   },
   {
