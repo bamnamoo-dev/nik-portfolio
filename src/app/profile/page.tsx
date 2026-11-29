@@ -96,7 +96,7 @@ export default function ProfilePage() {
         </section>
 
         <section className="mb-6">
-          <h2 className={h2}>강의 가능 주제</h2>
+          <h2 className={h2}>강의과정</h2>
           <ul className="space-y-3">
             {LECTURES.map((l) => (
               <li key={l.id} className={l.weak ? "opacity-80" : ""}>

@@ -7,7 +7,7 @@ export default function Lectures() {
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading
           eyebrow="강의·연수"
-          title="강의도 가능합니다."
+          title="강의과정"
           sub="도구 사용법과 활용 방법을 나누는 강의·연수는 협의해서 진행합니다."
         />
 
