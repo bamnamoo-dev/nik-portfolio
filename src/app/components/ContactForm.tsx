@@ -80,7 +80,7 @@ export default function ContactForm() {
               value={lectureTopic}
               onChange={(e) => setLectureTopic(e.target.value)}
               maxLength={200}
-              placeholder="예: 입문 - AI 실무 활용법"
+              placeholder="예: 초급과정 (1~2시간) - AI 기본개념 및 LLM 기초 사용법"
               className={inputCls}
             />
           </div>

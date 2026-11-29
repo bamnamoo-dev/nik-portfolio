@@ -13,14 +13,25 @@ export default function Lectures() {
 
         <ul className="grid md:grid-cols-3 gap-4">
           {LECTURES.map((lec) => (
-            <li key={lec.id} className={`reveal flex flex-col rounded-3xl bg-paper p-7 md:p-8 ${lec.weak ? "opacity-70" : ""}`}>
-              <p className="text-sm font-semibold text-body">
-                {lec.level} <span className="text-line mx-1">|</span> {lec.duration}
+            <li
+              key={lec.id}
+              className={`reveal flex flex-col rounded-3xl bg-paper border border-black/[0.06] p-6 sm:p-7 md:p-8 ${lec.weak ? "opacity-70" : ""}`}
+            >
+              <p className="text-sm font-semibold text-accent-strong">
+                {lec.level} <span className="text-line mx-1">|</span> <span className="text-body">{lec.duration}</span>
               </p>
-              <h3 className="text-xl font-semibold tracking-tight leading-snug mt-3">{lec.title}</h3>
+              <h3 className="text-lg sm:text-xl font-semibold tracking-tight leading-snug mt-3">{lec.title}</h3>
               {lec.badge && <p className="text-sm text-body mt-2">{lec.badge}</p>}
-              <p className="text-sm text-body mt-4 mb-6">
-                실습 도구{" "}
+              <ul className="mt-4 space-y-1.5 text-sm text-body leading-relaxed">
+                {lec.highlights.map((item) => (
+                  <li key={item} className="flex items-start gap-2">
+                    <span className="mt-2 w-1 h-1 shrink-0 rounded-full bg-body/60" aria-hidden="true"></span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-xs sm:text-sm text-body mt-5 mb-6 pt-4 border-t border-line/70">
+                참고 사례{" "}
                 {lec.tools.map((t, i) => (
                   <span key={t.name}>
                     {i > 0 && ", "}
@@ -31,7 +42,7 @@ export default function Lectures() {
                 ))}
               </p>
               <ChevronLink
-                href={`/?type=lecture&topic=${encodeURIComponent(`${lec.level} - ${lec.title}`)}#contact`}
+                href={`/?type=lecture&topic=${encodeURIComponent(`${lec.level} (${lec.duration}) - ${lec.title}`)}#contact`}
                 className="mt-auto text-[15px]"
               >
                 문의하기

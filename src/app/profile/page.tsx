@@ -105,7 +105,10 @@ export default function ProfilePage() {
                   {l.badge && <span className="font-normal text-[#6e6e73]"> ({l.badge})</span>}
                 </p>
                 <p className="text-[#6e6e73]">
-                  대상: {l.audience} · 실습 도구: {l.tools.map((t) => t.name).join(", ")}
+                  {l.highlights.join(" · ")}
+                </p>
+                <p className="text-[#6e6e73] text-[9.5pt]">
+                  대상: {l.audience} · 참고 사례: {l.tools.map((t) => t.name).join(", ")}
                 </p>
               </li>
             ))}
