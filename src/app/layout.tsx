@@ -3,13 +3,13 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ssanta.net"),
-  title: "Nik | 교육행정 AI 업무혁신 · AI-SEN 운영",
+  title: "Nik | 교육행정 AI·AX 업무혁신 · AI-SEN 운영",
   description:
-    "교육행정직으로 일하며 AI 관련 행정업무 도구를 사용하고, 개발하고, 공유합니다. 도움이나 소통이 필요하시면 연락 주세요.",
+    "현직 교육행정직 실무자가 직접 만들고 운영하는 AI-SEN(aisen.kr) 16종 업무 도구와 공공·교육행정 AX 강의·연수. 행정안전부 공공 AI 대전환 챌린지 우수상(서무비서 부문 전국 2위).",
   openGraph: {
-    title: "Nik | 교육행정 AI 업무혁신 · AI-SEN 운영",
+    title: "Nik | 교육행정 AI·AX 업무혁신 · AI-SEN 운영",
     description:
-      "교육행정직으로 일하며 AI 관련 행정업무 도구를 사용하고, 개발하고, 공유합니다.",
+      "현직 교육행정직 실무자가 직접 만들고 운영하는 AI-SEN 16종 도구와 공공·교육행정 AX 강의·연수.",
     url: "https://ssanta.net",
     siteName: "Nik",
     locale: "ko_KR",

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import QrCode from "../../components/QrCode";
 import { SITE } from "@/data/site";
 import { FEATURED_SOLUTIONS } from "@/data/solutions";
@@ -25,9 +26,12 @@ export default function PrintCardPage() {
     <main className="min-h-screen bg-[#e5e7eb] py-8 px-4 flex flex-col items-center gap-8">
       <style>{printCss}</style>
 
-      <div className="no-print max-w-xl text-sm text-[#1a1c1c] bg-white rounded-2xl p-5 leading-relaxed">
-        <h1 className="text-lg font-black mb-2">인쇄용 명함 시안 (90×50mm)</h1>
-        <ul className="list-disc pl-5 space-y-1">
+      <div className="no-print max-w-xl w-full text-sm text-ink bg-white rounded-2xl border border-black/[0.06] p-5 leading-relaxed">
+        <div className="flex items-center justify-between gap-3 mb-2">
+          <h1 className="text-lg font-bold">인쇄용 명함 시안 (90×50mm)</h1>
+          <Link href="/card" className="text-xs font-medium text-accent-strong hover:underline">‹ 디지털 명함으로</Link>
+        </div>
+        <ul className="list-disc pl-5 space-y-1 text-body">
           <li>점선은 재단선(90×50mm)입니다. 바깥 3mm는 도련(bleed)이며, 배경·색은 이 영역까지 채워서 인쇄소에 전달하세요.</li>
           <li>글자와 QR은 재단선 안쪽 3mm 이상 안전 여백에 두었습니다.</li>
           <li>인쇄 시 용지 크기 96×56mm, 여백 없음, 배율 100%로 설정하세요. 인쇄소 제출은 PDF로 저장하는 방식을 권장합니다.</li>
@@ -36,7 +40,7 @@ export default function PrintCardPage() {
         <button
           type="button"
           onClick={() => window.print()}
-          className="mt-4 bg-[#002147] text-white font-bold py-2.5 px-5 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600"
+          className="mt-4 bg-accent text-white font-medium py-2.5 px-5 rounded-full hover:bg-[#0077ed] transition-colors cursor-pointer"
         >
           인쇄 / PDF로 저장
         </button>

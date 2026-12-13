@@ -146,13 +146,13 @@ export default function Lectures() {
                       </span>
                     ))}
                   </p>
-                  <a
+                  <Link
                     href={`/?type=lecture&topic=${encodeURIComponent(`${lec.level} (${lec.duration}) - ${lec.title}`)}#contact`}
                     className={`group/link inline-flex items-center gap-1.5 text-[15px] font-semibold hover:underline underline-offset-4 ${t.cta}`}
                   >
                     이 과정으로 문의하기
                     <Chevron className="transition-transform group-hover/link:translate-x-0.5" />
-                  </a>
+                  </Link>
                 </div>
               </li>
             );

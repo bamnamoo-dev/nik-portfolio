@@ -12,11 +12,23 @@ const labelCls = "text-sm font-medium text-ink ml-1";
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
-  // 강의 목록의 [문의하기]에서 넘어오면 유형과 강의명을 미리 채웁니다. (/?type=lecture&topic=...)
+  // 강의 목록의 [이 과정으로 문의하기]에서 넘어오면 유형과 강의명을 미리 채웁니다. (/?type=lecture&topic=...)
   const params = useSearchParams();
-  const fromLecture = params.get("type") === "lecture";
-  const [type, setType] = useState<InquiryType>(fromLecture ? "강의·특강 요청" : INQUIRY_TYPES[0]);
-  const [lectureTopic, setLectureTopic] = useState(fromLecture ? (params.get("topic") ?? "").slice(0, 200) : "");
+  const typeParam = params.get("type");
+  const topicParam = params.get("topic") ?? "";
+  const paramKey = `${typeParam ?? ""}|${topicParam}`;
+  const [lastParamKey, setLastParamKey] = useState(paramKey);
+  const [type, setType] = useState<InquiryType>(typeParam === "lecture" ? "강의·특강 요청" : INQUIRY_TYPES[0]);
+  const [lectureTopic, setLectureTopic] = useState(typeParam === "lecture" ? topicParam.slice(0, 200) : "");
+
+  // 클라이언트 라우팅(Link)으로 강의 과정이 바뀌었을 때도 폼 값을 즉시 반영합니다.
+  if (paramKey !== lastParamKey) {
+    setLastParamKey(paramKey);
+    if (typeParam === "lecture") {
+      setType("강의·특강 요청");
+      if (topicParam) setLectureTopic(topicParam.slice(0, 200));
+    }
+  }
 
   // 스팸 방지: 폼이 열린 시각을 기록합니다. (사람은 3초 안에 작성하기 어렵습니다)
   const startedAt = useRef(0);
@@ -111,7 +123,7 @@ export default function ContactForm() {
           <div className="grid md:grid-cols-2 gap-6">
             <div className="space-y-2">
               <label htmlFor="desiredDate" className={labelCls}>희망 일정 <span className="font-normal text-body">(선택)</span></label>
-              <input type="text" id="desiredDate" name="desiredDate" placeholder="예: 11월 중순 오후" maxLength={100} className={inputCls} />
+              <input type="text" id="desiredDate" name="desiredDate" placeholder="예: 다음 달 중순 오후 (2시간)" maxLength={100} className={inputCls} />
             </div>
             <div className="space-y-2">
               <label htmlFor="headcount" className={labelCls}>예상 인원 <span className="font-normal text-body">(선택)</span></label>

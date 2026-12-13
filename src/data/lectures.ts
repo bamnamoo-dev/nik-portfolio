@@ -6,15 +6,12 @@ export interface Lecture {
   level: string;
   duration: string;
   schedule: string; // 공공·기업 표준 편성 형태
-  tagline: string;
   title: string;
   highlights: string[];
   outcome: string;
   audience: string;
   tools: { name: string; url: string }[];
   theme: "light" | "accent" | "dark";
-  badge?: string; // 있으면 카드에 표시
-  weak?: boolean;
 }
 
 export const LECTURES: Lecture[] = [
@@ -24,7 +21,6 @@ export const LECTURES: Lecture[] = [
     level: "초급과정",
     duration: "2시간",
     schedule: "전 직원 특강 · 1~2H 조율",
-    tagline: "리터러시 · 입문 특강",
     title: "AI 기본개념 및 LLM 기초 사용법",
     highlights: [
       "AI 기본 개념 및 생성형 AI 핵심 이해",
@@ -42,7 +38,6 @@ export const LECTURES: Lecture[] = [
     level: "중급과정",
     duration: "4시간",
     schedule: "반일 워크숍 · 2H×2회 분할 가능",
-    tagline: "실무 워크숍 · 가장 많이 찾는 과정",
     title: "AI 에이전트 활용 및 바이브코딩 기초",
     highlights: [
       "초급과정 핵심 내용 포함",
@@ -53,7 +48,6 @@ export const LECTURES: Lecture[] = [
     audience: "AI 에이전트와 업무 도구 제작을 직접 해 보고 싶은 실무자",
     tools: [{ name: "AI-SEN 포털 사례", url: SITE.portalUrl }],
     theme: "accent",
-    badge: "가장 많이 찾는 과정",
   },
   {
     id: "advanced",
@@ -61,7 +55,6 @@ export const LECTURES: Lecture[] = [
     level: "심화과정",
     duration: "8~16시간",
     schedule: "1~2일 집중 · 2~4주 다회차 가능",
-    tagline: "풀스택 제작 · 배포 완성",
     title: "바이브코딩 중급 (프론트엔드 · 백엔드 · DB · 배포)",
     highlights: [
       "중급과정 핵심 내용 포함",
