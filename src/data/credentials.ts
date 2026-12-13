@@ -1,6 +1,6 @@
 // 이력·자격 데이터. 이 파일만 수정하면 메인 페이지와 /profile에 함께 반영됩니다.
 // 확인되지 않은 자격·수상·직함은 추가하지 마세요. 인증서 원본 이미지는 사용하지 않습니다.
-export type CredentialStatus = "수상" | "취득" | "진행 중" | "예정";
+export type CredentialStatus = "수상" | "취득" | "수료" | "진행 중" | "예정";
 
 export type CredentialImageKind = "badge" | "landscape" | "portrait";
 
@@ -52,9 +52,9 @@ export const CREDENTIALS: Credential[] = [
     imageKind: "badge",
   },
   {
-    status: "진행 중",
+    status: "수료",
     title: "서울특별시교육청 및 통합노조 AI 혁신가 과정 1기 (10주)",
-    date: "~2026.12.11",
+    date: "2026.12.11 수료",
   },
   {
     // TODO: 노출 여부는 직접 정하세요. 기본은 숨김입니다.

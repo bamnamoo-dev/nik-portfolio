@@ -4,6 +4,7 @@ import type { CredentialStatus } from "@/data/credentials";
 const DOT: Record<CredentialStatus, string> = {
   수상: "bg-[#0071e3]",
   취득: "bg-[#30d158]",
+  수료: "bg-[#30d158]",
   "진행 중": "bg-[#ff9f0a]",
   예정: "bg-[#aeaeb2]",
 };
