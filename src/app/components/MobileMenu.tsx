@@ -37,25 +37,25 @@ export default function MobileMenu({ links, pages }: MobileMenuProps) {
       </button>
 
       {open && (
-        <div id={panelId} className="absolute top-full inset-x-0 h-[calc(100dvh-3rem)] bg-white">
-          <nav aria-label="모바일 메뉴" className="px-8 pt-6">
-            <ul>
+        <div id={panelId} className="absolute top-full inset-x-0 h-[calc(100dvh-3rem)] overflow-y-auto bg-white border-t border-black/[0.06]">
+          <nav aria-label="모바일 메뉴" className="px-6 pt-4 pb-10">
+            <ul className="divide-y divide-line/60">
               {links.map((l) => (
                 <li key={l.href}>
                   <a
                     href={l.href}
                     onClick={() => setOpen(false)}
-                    className="block py-3 text-2xl font-semibold tracking-tight text-ink"
+                    className="block py-3.5 text-xl font-semibold tracking-tight text-ink"
                   >
                     {l.label}
                   </a>
                 </li>
               ))}
             </ul>
-            <ul className="mt-6 pt-6 border-t border-black/10">
+            <ul className="mt-5 pt-5 border-t border-black/10 space-y-1">
               {pages.map((p) => (
                 <li key={p.href}>
-                  <Link href={p.href} onClick={() => setOpen(false)} className="block py-2.5 text-base text-body">
+                  <Link href={p.href} onClick={() => setOpen(false)} className="block py-2.5 text-base font-medium text-body">
                     {p.label}
                   </Link>
                 </li>

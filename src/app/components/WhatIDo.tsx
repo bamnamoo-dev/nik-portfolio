@@ -39,7 +39,7 @@ function BrowserFrame({ url, children }: { url: string; children: React.ReactNod
         <span className="w-2.5 h-2.5 rounded-full bg-[#ff5f57]"></span>
         <span className="w-2.5 h-2.5 rounded-full bg-[#febc2e]"></span>
         <span className="w-2.5 h-2.5 rounded-full bg-[#28c840]"></span>
-        <span className="ml-3 mr-12 flex-1 rounded-md bg-white px-3 py-0.5 text-xs text-body text-center">{url}</span>
+        <span className="mx-2 sm:ml-3 sm:mr-12 flex-1 rounded-md bg-white px-3 py-0.5 text-xs text-body text-center truncate">{url}</span>
       </div>
       {children}
     </div>
@@ -110,11 +110,11 @@ export default function WhatIDo() {
   }, []);
 
   return (
-    <section id="about" className="bg-paper py-24 md:py-36">
-      <div className="max-w-5xl mx-auto px-6">
+    <section id="about" className="bg-paper py-16 sm:py-20 md:py-28">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <SectionHeading eyebrow="하는 일" title="쓰고, 만들고, 나눕니다." />
 
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16">
           <div>
             {STEPS.map((s, i) => (
               <div
@@ -123,14 +123,14 @@ export default function WhatIDo() {
                 ref={(el) => {
                   refs.current[i] = el;
                 }}
-                className="lg:min-h-[48vh] flex flex-col justify-center py-8 lg:py-0"
+                className="lg:min-h-[48vh] flex flex-col justify-center py-6 sm:py-8 lg:py-0"
               >
                 <div className={`transition-opacity duration-500 ${active === i ? "lg:opacity-100" : "lg:opacity-30"}`}>
-                  <p className="text-sm font-semibold text-body tabular-nums whitespace-pre mb-3">{s.kicker}</p>
-                  <h3 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">{s.title}</h3>
-                  <p className="text-lg text-body leading-relaxed max-w-md">{s.desc}</p>
+                  <p className="text-xs sm:text-sm font-semibold text-body tabular-nums whitespace-pre mb-2 sm:mb-3">{s.kicker}</p>
+                  <h3 className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight mb-3 sm:mb-4">{s.title}</h3>
+                  <p className="text-[15px] sm:text-lg text-body leading-relaxed max-w-md">{s.desc}</p>
                 </div>
-                <div className="lg:hidden mt-8">
+                <div className="lg:hidden mt-5 sm:mt-8">
                   <Visual stepKey={s.key} />
                 </div>
               </div>

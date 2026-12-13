@@ -73,7 +73,7 @@ const CARD_THEME: Record<
 
 export default function Lectures() {
   return (
-    <section id="lectures" className="bg-white py-24 md:py-36">
+    <section id="lectures" className="bg-white py-16 sm:py-20 md:py-28">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <SectionHeading
           eyebrow="내부 연수 · 기관 특강"
@@ -88,7 +88,7 @@ export default function Lectures() {
             return (
               <li
                 key={lec.id}
-                className={`reveal card-lift flex flex-col rounded-3xl p-6 sm:p-7 md:p-8 ${t.card}`}
+                className={`reveal card-lift flex flex-col rounded-3xl p-5 sm:p-7 md:p-8 ${t.card}`}
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className={`text-sm font-semibold ${t.step}`}>
@@ -160,11 +160,11 @@ export default function Lectures() {
         </ul>
 
         {/* 4단계 진행 프로세스 */}
-        <div className="reveal mt-6 rounded-3xl bg-paper border border-black/[0.06] p-6 sm:p-8 md:p-10">
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-6">
+        <div className="reveal mt-5 sm:mt-6 rounded-3xl bg-paper border border-black/[0.06] p-5 sm:p-8 md:p-10">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-5 sm:mb-6">
             <div>
               <p className="text-xs font-semibold text-accent-strong">진행 흐름</p>
-              <h3 className="text-xl sm:text-2xl font-semibold tracking-tight mt-1">
+              <h3 className="text-lg sm:text-2xl font-semibold tracking-tight mt-1">
                 기관 상황에 맞춰 이렇게 준비합니다
               </h3>
             </div>
@@ -177,11 +177,11 @@ export default function Lectures() {
             </Link>
           </div>
 
-          <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <ol className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5">
             {LECTURE_PROCESS.map((p) => (
-              <li key={p.step} className="rounded-2xl bg-white border border-black/[0.06] p-5">
+              <li key={p.step} className="rounded-2xl bg-white border border-black/[0.06] p-4 sm:p-5">
                 <span className="text-xs font-bold text-accent-strong tabular-nums">{p.step}</span>
-                <h4 className="text-base font-semibold tracking-tight text-ink mt-1.5">{p.title}</h4>
+                <h4 className="text-[15px] sm:text-base font-semibold tracking-tight text-ink mt-1.5">{p.title}</h4>
                 <p className="text-xs sm:text-sm text-body leading-relaxed mt-1.5">{p.desc}</p>
               </li>
             ))}
@@ -189,21 +189,21 @@ export default function Lectures() {
         </div>
 
         {/* 교육담당자 자주 묻는 질문 (FAQ) */}
-        <div className="reveal mt-6 rounded-3xl bg-paper border border-black/[0.06] p-6 sm:p-8 md:p-10">
-          <div className="mb-5">
+        <div className="reveal mt-5 sm:mt-6 rounded-3xl bg-paper border border-black/[0.06] p-5 sm:p-8 md:p-10">
+          <div className="mb-4 sm:mb-5">
             <p className="text-xs font-semibold text-accent-strong">FAQ</p>
-            <h3 className="text-xl sm:text-2xl font-semibold tracking-tight mt-1">
+            <h3 className="text-lg sm:text-2xl font-semibold tracking-tight mt-1">
               강의·연수 담당자분들이 자주 묻는 질문
             </h3>
           </div>
-          <div className="divide-y divide-line/80 rounded-2xl bg-white border border-black/[0.06] px-5 sm:px-6">
+          <div className="divide-y divide-line/80 rounded-2xl bg-white border border-black/[0.06] px-4 sm:px-6">
             {LECTURE_FAQS.map((faq) => (
               <details key={faq.q} className="group py-4 sm:py-5">
-                <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-[15px] sm:text-base text-ink [&::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between gap-3 sm:gap-4 cursor-pointer list-none font-semibold text-[14.5px] sm:text-base text-ink leading-snug [&::-webkit-details-marker]:hidden">
                   <span>{faq.q}</span>
                   <Chevron className="faq-chevron shrink-0 text-body" />
                 </summary>
-                <p className="text-sm sm:text-[15px] text-body leading-relaxed mt-3 pr-6">
+                <p className="text-[13.5px] sm:text-[15px] text-body leading-relaxed mt-2.5 sm:mt-3 sm:pr-6">
                   {faq.a}
                 </p>
               </details>

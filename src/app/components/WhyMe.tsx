@@ -3,7 +3,7 @@ import { SectionHeading } from "./ui";
 // 현직 공무원 AI·AX 실무 강사로서의 차별점 — 4카드 비대칭 벤토 그리드
 export default function WhyMe() {
   return (
-    <section id="why" className="bg-paper py-24 md:py-32">
+    <section id="why" className="bg-paper py-16 sm:py-20 md:py-28">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <SectionHeading
           eyebrow="공공·교육행정 AX"
@@ -11,9 +11,9 @@ export default function WhyMe() {
           sub="화려한 이론보다 공공·교육 현장에서 실제로 통하는 업무 전환을 다룹니다."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-6 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-6 gap-3.5 sm:gap-4">
           {/* 1. 메인 강점 카드 (다크 네이비 포인트) */}
-          <div className="reveal card-lift relative overflow-hidden md:col-span-4 rounded-3xl bg-[#0f172a] text-white p-7 sm:p-9 md:p-10 border border-white/10">
+          <div className="reveal card-lift relative overflow-hidden md:col-span-4 rounded-3xl bg-[#0f172a] text-white p-6 sm:p-9 md:p-10 border border-white/10">
             <div
               className="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-[#38bdf8]/15 blur-3xl"
               aria-hidden="true"
@@ -45,7 +45,7 @@ export default function WhyMe() {
           </div>
 
           {/* 2. 보안·폐쇄망 원칙 */}
-          <div className="reveal card-lift md:col-span-2 rounded-3xl bg-[#eef5ff] border border-[#d6e6ff] p-7 sm:p-8 flex flex-col justify-between">
+          <div className="reveal card-lift md:col-span-2 rounded-3xl bg-[#eef5ff] border border-[#d6e6ff] p-6 sm:p-8 flex flex-col justify-between">
             <div>
               <span className="inline-grid place-items-center w-10 h-10 rounded-2xl bg-white text-[#0066cc] shadow-xs border border-[#d6e6ff]">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -63,7 +63,7 @@ export default function WhyMe() {
           </div>
 
           {/* 3. 직접 운영 중인 16종 실전 사례 */}
-          <div className="reveal card-lift md:col-span-3 rounded-3xl bg-[#eff8f3] border border-[#d5ede0] p-7 sm:p-8 flex flex-col justify-between">
+          <div className="reveal card-lift md:col-span-3 rounded-3xl bg-[#eff8f3] border border-[#d5ede0] p-6 sm:p-8 flex flex-col justify-between">
             <div>
               <span className="inline-grid place-items-center w-10 h-10 rounded-2xl bg-white text-emerald-700 shadow-xs border border-[#d5ede0]">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -83,7 +83,7 @@ export default function WhyMe() {
           </div>
 
           {/* 4. 비전공자 눈높이 · 맞춤 커리큘럼 */}
-          <div className="reveal card-lift md:col-span-3 rounded-3xl bg-[#fdf6ec] border border-[#f0dec2] p-7 sm:p-8 flex flex-col justify-between">
+          <div className="reveal card-lift md:col-span-3 rounded-3xl bg-[#fdf6ec] border border-[#f0dec2] p-6 sm:p-8 flex flex-col justify-between">
             <div>
               <span className="inline-grid place-items-center w-10 h-10 rounded-2xl bg-white text-amber-800 shadow-xs border border-[#f0dec2]">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

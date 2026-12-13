@@ -46,8 +46,8 @@ export default function Creative() {
   ];
 
   return (
-    <section id="creative" className="bg-white py-24 md:py-36">
-      <div className="max-w-5xl mx-auto px-6">
+    <section id="creative" className="bg-white py-16 sm:py-20 md:py-28">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <SectionHeading eyebrow="기록하는 일상" title="영상과 글로도 나눕니다." />
 
         <div className="grid md:grid-cols-2 gap-4">

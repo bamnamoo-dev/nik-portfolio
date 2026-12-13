@@ -6,7 +6,7 @@ import { sendEmail } from "../actions";
 import { INQUIRY_TYPES, type InquiryType } from "@/data/inquiry";
 
 const inputCls =
-  "w-full px-4 py-3.5 bg-white border border-line rounded-xl text-[17px] placeholder:text-[#aeaeb2] focus:border-accent focus:ring-4 focus:ring-accent/15 transition-shadow outline-none";
+  "w-full px-4 py-3 sm:py-3.5 bg-white border border-line rounded-xl text-[16px] sm:text-[17px] placeholder:text-[#aeaeb2] focus:border-accent focus:ring-4 focus:ring-accent/15 transition-shadow outline-none";
 const labelCls = "text-sm font-medium text-ink ml-1";
 
 export default function ContactForm() {
@@ -59,8 +59,8 @@ export default function ContactForm() {
   }
 
   return (
-    <div className="bg-white border border-black/[0.06] shadow-[0_12px_36px_-20px_rgb(15_23_42/0.12)] p-6 sm:p-10 md:p-12 rounded-3xl">
-      <form onSubmit={handleSubmit} className="space-y-6">
+    <div className="bg-white border border-black/[0.06] shadow-[0_12px_36px_-20px_rgb(15_23_42/0.12)] p-5 sm:p-10 md:p-12 rounded-3xl">
+      <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6">
         {/* 허니팟: 사람에게는 보이지 않고, 봇이 채우면 차단됩니다. */}
         <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
           <label htmlFor="website">웹사이트</label>

@@ -22,7 +22,7 @@ export default function Nav() {
       aria-label="주요 메뉴"
       className="fixed top-0 inset-x-0 z-50 h-12 bg-white/80 backdrop-blur-xl backdrop-saturate-150 border-b border-black/[0.08]"
     >
-      <div className="max-w-5xl h-full mx-auto px-6 flex items-center justify-between">
+      <div className="max-w-5xl h-full mx-auto px-4 sm:px-6 flex items-center justify-between">
         <a href="#" className="text-lg font-semibold tracking-tight">Nik</a>
         <div className="hidden md:flex items-center gap-7 text-[13px] text-ink/80">
           {LINKS.map((l) => (

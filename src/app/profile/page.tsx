@@ -36,14 +36,14 @@ export default function ProfilePage() {
         <PrintButton className="bg-accent text-white font-medium py-2 px-5 rounded-full hover:bg-[#0077ed]" />
       </div>
 
-      <article className="sheet bg-white mx-auto shadow-sm rounded-sm w-full max-w-[210mm] min-h-[297mm] p-[11mm] text-[#1d1d1f] text-[9.8pt] leading-snug">
-        <header className="flex items-center gap-5 mb-5">
-          <div className="relative w-18 h-18 rounded-full overflow-hidden bg-paper shrink-0">
+      <article className="sheet bg-white mx-auto shadow-sm rounded-xl sm:rounded-sm w-full max-w-[210mm] sm:min-h-[297mm] p-5 sm:p-[11mm] text-[#1d1d1f] text-[9.8pt] leading-snug">
+        <header className="flex flex-col sm:flex-row items-start sm:items-center gap-3.5 sm:gap-5 mb-5">
+          <div className="relative w-16 h-16 sm:w-18 sm:h-18 rounded-full overflow-hidden bg-paper shrink-0">
             <Image src="/images/brand-profile.png" alt="닉아저씨 마스코트" fill sizes="72px" className="object-cover" />
           </div>
           <div>
             <p className="text-[9pt] font-semibold text-[#6e6e73] mb-0.5">{SITE.affiliation} · {SITE.role}</p>
-            <h1 className="text-[22pt] font-semibold tracking-tight text-[#1d1d1f] leading-none">{name}</h1>
+            <h1 className="text-[20pt] sm:text-[22pt] font-semibold tracking-tight text-[#1d1d1f] leading-none">{name}</h1>
             <p className="text-[10.5pt] font-medium text-[#1d1d1f] mt-1">{SITE.tagline}</p>
             <p className="mt-1">현직 교육행정직 실무자로 AI 업무 도구를 직접 개발·운영하고 있으며, 교육청·학교 내부 연수를 중심으로 공공·교육행정 AX 강의도 진행합니다.</p>
           </div>

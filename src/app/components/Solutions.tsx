@@ -47,7 +47,7 @@ export default function Solutions() {
   const [main, ...rest] = FEATURED_SOLUTIONS;
 
   return (
-    <section id="solutions" className="bg-white py-20 md:py-28">
+    <section id="solutions" className="bg-white py-16 sm:py-20 md:py-28">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <SectionHeading
           eyebrow="AI-SEN 운영"
@@ -155,23 +155,23 @@ export default function Solutions() {
             </ChevronLink>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
             {CATEGORY_ORDER.map((cat) => {
               const tools = OTHER_TOOLS.filter((t) => t.category === cat.key);
               return (
                 <div
                   key={cat.key}
-                  className="rounded-2xl bg-white border border-black/[0.06] p-4"
+                  className="rounded-2xl bg-white border border-black/[0.06] p-3.5 sm:p-4"
                 >
-                  <p className="flex items-center gap-1.5 text-xs font-semibold text-body mb-2.5">
+                  <p className="flex items-center gap-1.5 text-[11.5px] sm:text-xs font-semibold text-body mb-2 sm:mb-2.5">
                     <span className={`w-1.5 h-1.5 rounded-full ${cat.dot}`} aria-hidden="true" />
                     {cat.key}
                   </p>
-                  <ul className="space-y-2">
+                  <ul className="space-y-1.5 sm:space-y-2">
                     {tools.map((t) => (
                       <li key={t.name} className="leading-snug">
-                        <span className="block text-[13.5px] font-semibold text-ink">{t.name}</span>
-                        <span className="block text-xs text-body">{t.summary}</span>
+                        <span className="block text-[13px] sm:text-[13.5px] font-semibold text-ink">{t.name}</span>
+                        <span className="block text-[11.5px] sm:text-xs text-body">{t.summary}</span>
                       </li>
                     ))}
                   </ul>
