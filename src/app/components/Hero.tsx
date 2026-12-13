@@ -10,11 +10,11 @@ export default function Hero() {
       <div className="hero-in relative max-w-5xl mx-auto px-5 sm:px-6 text-center">
         <a
           href="#credentials"
-          className="group inline-flex items-center gap-2 rounded-full bg-white/90 backdrop-blur-sm border border-[#d6e6ff] shadow-[0_4px_16px_-8px_rgb(0_113_227/0.35)] px-3.5 sm:px-4 py-1.5 text-xs sm:text-[13px] font-medium text-[#0055b3] hover:bg-[#eef5ff] transition-colors mb-7"
+          className="group inline-flex items-center gap-2 rounded-full bg-white/90 backdrop-blur-sm border border-[#d6e6ff] shadow-[0_4px_16px_-8px_rgb(0_113_227/0.35)] px-3.5 sm:px-4 py-1.5 text-xs sm:text-[13px] leading-snug font-medium text-[#0055b3] hover:bg-[#eef5ff] transition-colors mb-7"
         >
           <span className="w-1.5 h-1.5 shrink-0 rounded-full bg-[#0071e3]" aria-hidden="true"></span>
-          <span>행정안전부 공공 AI 대전환 챌린지 우수상 · 전국 2위</span>
-          <Chevron className="text-[#0071e3] transition-transform group-hover:translate-x-0.5" />
+          <span>행정안전부 공공 AI 대전환 챌린지 우수상 · 서무비서 부문 전국 2위</span>
+          <Chevron className="shrink-0 text-[#0071e3] transition-transform group-hover:translate-x-0.5" />
         </a>
 
         <div className="relative mx-auto w-16 h-16 md:w-20 md:h-20 rounded-full overflow-hidden mb-5 bg-paper ring-4 ring-white shadow-[0_10px_28px_-10px_rgb(15_23_42/0.22)]">
