@@ -9,7 +9,7 @@ export default function Timeline() {
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading eyebrow="수상 · 학습과 인증" title="수상·이력·자격" />
 
-        <ol className="reveal rounded-3xl bg-white px-5 sm:px-6 md:px-10">
+        <ol className="reveal rounded-3xl bg-white border border-black/[0.06] shadow-[0_10px_32px_-20px_rgb(15_23_42/0.12)] px-5 sm:px-6 md:px-10">
           {VISIBLE_CREDENTIALS.map((c) => (
             <li
               key={c.title}

@@ -2,10 +2,11 @@ import Link from "next/link";
 import MobileMenu from "./MobileMenu";
 
 const LINKS = [
-  { href: "#about", label: "하는 일" },
+  { href: "#why", label: "강점" },
   { href: "#solutions", label: "솔루션" },
   { href: "#credentials", label: "이력" },
   { href: "#lectures", label: "강의" },
+  { href: "#about", label: "하는 일" },
   { href: "#creative", label: "기록" },
 ];
 

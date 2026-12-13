@@ -84,6 +84,37 @@
 .group:hover .tile-img {
   transform: scale(1.025);
 }
+
+/* 히어로 배경: 미세한 도트 격자 + 상단 은은한 블루 빛 */
+.hero-surface {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(65% 48% at 50% 0%, rgba(0, 113, 227, 0.09) 0%, rgba(14, 165, 233, 0.04) 45%, rgba(255, 255, 255, 0) 75%),
+    radial-gradient(rgba(15, 23, 42, 0.065) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+  background-position: center top, center top;
+}
+
+/* 카드 미세 상승 인터랙션 */
+.card-lift {
+  transition: transform 0.28s cubic-bezier(.2,.7,.2,1), box-shadow 0.28s cubic-bezier(.2,.7,.2,1), border-color 0.28s ease;
+}
+.card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -20px rgb(15 23 42 / 0.16);
+}
+
+/* FAQ 아코디언 화살표 회전 */
+details .faq-chevron {
+  transition: transform 0.22s ease;
+}
+details[open] .faq-chevron {
+  transform: rotate(90deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .group:hover .tile-img { transform: none; }
+  .group:hover .tile-img,
+  .card-lift:hover {
+    transform: none;
+  }
 }

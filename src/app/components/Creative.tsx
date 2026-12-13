@@ -46,7 +46,7 @@ export default function Creative() {
   ];
 
   return (
-    <section id="creative" className="bg-paper py-24 md:py-36">
+    <section id="creative" className="bg-white py-24 md:py-36">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeading eyebrow="기록하는 일상" title="영상과 글로도 나눕니다." />
 
@@ -57,7 +57,7 @@ export default function Creative() {
               href={c.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="reveal group flex flex-col rounded-3xl overflow-hidden bg-white border border-black/[0.06]"
+              className="reveal card-lift group flex flex-col rounded-3xl overflow-hidden bg-paper border border-black/[0.06]"
             >
               {c.art}
               <div className="flex-1 flex flex-col p-6 sm:p-7 md:p-8">

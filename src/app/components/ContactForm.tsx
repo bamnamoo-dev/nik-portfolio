@@ -47,7 +47,7 @@ export default function ContactForm() {
   }
 
   return (
-    <div className="bg-paper p-6 sm:p-10 md:p-12 rounded-3xl">
+    <div className="bg-white border border-black/[0.06] shadow-[0_12px_36px_-20px_rgb(15_23_42/0.12)] p-6 sm:p-10 md:p-12 rounded-3xl">
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* 허니팟: 사람에게는 보이지 않고, 봇이 채우면 차단됩니다. */}
         <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
