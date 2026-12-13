@@ -5,6 +5,7 @@ export interface Lecture {
   step: string;
   level: string;
   duration: string;
+  schedule: string; // 공공·기업 표준 편성 형태
   tagline: string;
   title: string;
   highlights: string[];
@@ -21,8 +22,9 @@ export const LECTURES: Lecture[] = [
     id: "intro",
     step: "01",
     level: "초급과정",
-    duration: "1~2시간",
-    tagline: "전 직원 특강 · 리터러시",
+    duration: "2시간",
+    schedule: "전 직원 특강 · 1~2H 조율",
+    tagline: "리터러시 · 입문 특강",
     title: "AI 기본개념 및 LLM 기초 사용법",
     highlights: [
       "AI 기본 개념 및 생성형 AI 핵심 이해",
@@ -38,8 +40,9 @@ export const LECTURES: Lecture[] = [
     id: "mid",
     step: "02",
     level: "중급과정",
-    duration: "3~4시간",
-    tagline: "실무 워크숍 · 추천",
+    duration: "4시간",
+    schedule: "반일 워크숍 · 2H×2회 분할 가능",
+    tagline: "실무 워크숍 · 가장 많이 찾는 과정",
     title: "AI 에이전트 활용 및 바이브코딩 기초",
     highlights: [
       "초급과정 핵심 내용 포함",
@@ -56,7 +59,8 @@ export const LECTURES: Lecture[] = [
     id: "advanced",
     step: "03",
     level: "심화과정",
-    duration: "5~8시간",
+    duration: "8~16시간",
+    schedule: "1~2일 집중 · 2~4주 다회차 가능",
     tagline: "풀스택 제작 · 배포 완성",
     title: "바이브코딩 중급 (프론트엔드 · 백엔드 · DB · 배포)",
     highlights: [
@@ -112,6 +116,6 @@ export const LECTURE_FAQS = [
   },
   {
     q: "강의 시간이나 주제를 기관 상황에 맞게 조정할 수 있나요?",
-    a: "가능합니다. 1~2시간 전 직원 특강부터 3~4시간 소그룹 워크숍, 5~8시간 심화 제작 과정까지 인원과 일정에 맞춰 유연하게 구성하며, 결재·검토용 1페이지 프로필도 바로 출력하실 수 있습니다.",
+    a: "가능합니다. 2시간 전 직원 특강부터 4시간 반일 실무 워크숍, 8~16시간(1~2일 집중 또는 2~4주 다회차) 심화 제작 과정까지 인원과 일정에 맞춰 유연하게 구성하며, 결재·검토용 1페이지 프로필도 바로 출력하실 수 있습니다.",
   },
 ] as const;

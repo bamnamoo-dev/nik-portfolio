@@ -93,8 +93,8 @@ export default function WhyMe() {
               </span>
               <h3 className="text-xl font-semibold tracking-tight text-ink mt-5">비전공자 눈높이 · 기관 맞춤</h3>
               <p className="text-sm sm:text-[15px] text-[#57534e] leading-relaxed mt-2.5">
-                코딩 경험이 없는 직원도 바로 따라올 수 있게 눈높이를 맞춥니다. 1~2시간 전 직원 특강부터
-                3~8시간 실습 워크숍까지 유연하게 설계합니다.
+                코딩 경험이 없는 직원도 바로 따라올 수 있게 눈높이를 맞춥니다. 2시간 전 직원 특강부터
+                4시간 반일 워크숍, 1~2일 심화 과정까지 유연하게 설계합니다.
               </p>
             </div>
             <p className="text-xs font-semibold text-amber-900 mt-6">초급 · 중급 · 심화 모듈형 구성</p>

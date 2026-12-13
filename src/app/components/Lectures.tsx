@@ -99,7 +99,7 @@ export default function Lectures() {
                   </span>
                 </div>
 
-                <p className={`text-xs font-medium mt-2 ${t.tagline}`}>{lec.tagline}</p>
+                <p className={`text-xs font-medium mt-2 ${t.tagline}`}>{lec.schedule}</p>
                 <h3 className={`text-lg sm:text-xl font-semibold tracking-tight leading-snug mt-2 ${t.title}`}>
                   {lec.title}
                 </h3>

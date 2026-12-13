@@ -101,8 +101,7 @@ export default function ProfilePage() {
             {LECTURES.map((l) => (
               <li key={l.id} className={l.weak ? "opacity-80" : ""}>
                 <p className="font-bold">
-                  [{l.level} · {l.duration}] {l.title}
-                  {l.badge && <span className="font-normal text-[#6e6e73]"> ({l.badge})</span>}
+                  [{l.level} · {l.duration} ({l.schedule})] {l.title}
                 </p>
                 <p className="text-[#6e6e73]">
                   {l.highlights.join(" · ")}
